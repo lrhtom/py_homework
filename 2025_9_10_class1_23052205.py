@@ -14,4 +14,5 @@ from  collections import defaultdict
 from  collections import ChainMap
 from  collections import Counter
 from queue import PriorityQueue
+print("input the sum:",end='')
 print(sum(list(map(int,input().split()))))
